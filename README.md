@@ -56,3 +56,7 @@
 
 - [GitHub Pages 入门](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)：发布个人主页或项目文档，具体可用性和限制以官方说明为准。
 - [管理个人资料 README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)：了解同名公开仓库的个人资料展示规则。
+
+## 配套实践资料
+
+- [第 100 期 · 企业 Agent 交付清单与上线决策单](./docs/100-fde-delivery.md)
